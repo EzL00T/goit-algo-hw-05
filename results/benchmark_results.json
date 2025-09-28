@@ -1,0 +1,26 @@
+{
+  "Article 1": {
+    "Existing intro phrase": {
+      "Boyer-Moore": 7.814278693071433e-06,
+      "Knuth-Morris-Pratt": 5.785708448716573e-06,
+      "Rabin-Karp": 4.357142773057733e-06
+    },
+    "Missing invented": {
+      "Boyer-Moore": 0.00012487143145075867,
+      "Knuth-Morris-Pratt": 0.002185685693153313,
+      "Rabin-Karp": 0.002947671422069626
+    }
+  },
+  "Article 2": {
+    "Existing 'рекомендаційної системи'": {
+      "Boyer-Moore": 8.014280215970107e-06,
+      "Knuth-Morris-Pratt": 7.74284957775048e-06,
+      "Rabin-Karp": 1.5899988024362495e-05
+    },
+    "Missing invented": {
+      "Boyer-Moore": 0.0002402428737176316,
+      "Knuth-Morris-Pratt": 0.0018672428393204296,
+      "Rabin-Karp": 0.004235942881288273
+    }
+  }
+}
